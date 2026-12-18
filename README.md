@@ -9,6 +9,13 @@ audited in a tamper-evident chain, and every cost is metered per tenant.
 > and production, every command in order. **Index of all docs:** [`docs/README.md`](docs/README.md) ·
 > [`CONTRIBUTING.md`](CONTRIBUTING.md) · [`SECURITY.md`](SECURITY.md)
 
+
+## Project Demo
+
+Explore the Enterprise Knowledge & Support Copilot in action.
+
+https://github.com/user-attachments/assets/6070e36f-d0d5-4fae-911c-6741167db843
+
 ## Why it is built this way
 
 | Principle | What it means in the code |
